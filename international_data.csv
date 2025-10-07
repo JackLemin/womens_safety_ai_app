@@ -1,0 +1,21 @@
+country,region,pepper_spray_legal,stun_gun_legal,defensive_knife_legal,personal_alarm_legal,emergency_number,police_response_time_min,tourism_safety_index,safe_taxi_service,safe_public_transport_rating,women_legal_protection_index,local_safety_apps
+India,South Asia,yes_permit,no,restricted,yes,112,18,5.2,medium,3.5,6.1,Himmat Plus
+USA,North America,yes,restricted,restricted,yes,911,9,7.6,high,7.0,8.5,Circle of 6
+UK,Europe,restricted,no,restricted,yes,999,10,8.1,high,7.5,8.9,Hollie Guard
+Australia,Oceania,restricted,restricted,restricted,yes,000,11,8.5,high,7.8,9.0,WalkSafe
+Japan,East Asia,restricted,no,restricted,yes,110,8,9.2,high,9.0,8.0,Digi Police
+Thailand,Southeast Asia,restricted,no,restricted,yes,191,18,6.0,medium,5.0,5.8,Tourist Police I Lert U
+South Africa,Africa,yes_permit,restricted,restricted,yes,10111,22,4.5,low,3.0,6.5,Namola
+Mexico,Latin America,restricted,no,restricted,yes,911,20,5.0,low,4.5,6.0,SOS Mexico
+France,Europe,restricted,no,restricted,yes,112,10,8.0,high,7.2,8.7,App-Elles
+Germany,Europe,restricted,no,restricted,yes,110,9,8.3,high,8.0,9.0,WayGuard
+Italy,Europe,restricted,no,restricted,yes,112,12,7.8,medium,6.5,8.4,Shaw-Fear
+Spain,Europe,restricted,no,restricted,yes,112,11,7.9,high,7.0,8.5,AlertCops
+Canada,North America,restricted,restricted,restricted,yes,911,10,8.4,high,7.7,9.0,SOS Response
+Brazil,Latin America,restricted,no,restricted,yes,190,25,4.8,low,4.0,5.5,190 Women
+China,East Asia,no,no,restricted,yes,110,12,7.0,high,7.5,6.0,WeChat SOS
+United Arab Emirates,Middle East,no,no,no,yes,999,8,8.8,high,8.0,6.5,SOS Dubai
+Singapore,Southeast Asia,no,no,no,yes,999,7,9.5,high,9.5,8.5,SG Secure
+Indonesia,Southeast Asia,restricted,no,restricted,yes,110,23,5.5,low,4.0,5.0,MITA Police App
+Netherlands,Europe,restricted,no,restricted,yes,112,9,8.5,high,8.5,9.2,NORA
+Switzerland,Europe,restricted,no,restricted,yes,117,8,9.0,high,9.0,9.0,3D Security
